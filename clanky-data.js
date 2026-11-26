@@ -1,5 +1,22 @@
 const clankyData = [
 
+                   {
+        id: "27-Hodnoceni-Podzimni-Sezony-B-Tym",
+        kat: "b-tym",
+        badgeText: "B-tým",
+        badgeClass: "badge-b-tym",
+        datum: "26. 11. 2026",
+        autor: "Ondřej Gruncl | Maroš Sabo",
+        titulek: "Béčko se vrátilo po roční přestávce. Jak se mu dařilo na podzim? ",
+        perex: "Vamberecký B-tým se kvůli přeřazení áčka v sezoně 2025/26 nezapojil do žádné soutěže. Letos se však vrátil do 10. ligy a hned začal znovu vítězit. Po devíti odehraných zápasech zakončila rezerva podzim na třetím místě se ziskem patnácti bodů.",
+        obrazek: "images/clanek27.jpeg",
+        obsah: `
+        <p>Vstup do soutěže byl výborný. V prvních dvou kolech si svěřenci <b>Maroše Saba</b> připsali pokaždé tři body za shodné vítězství 3:0. První porážka přišla až ve třetím zápase, který odehráli na domácím hřišti. V Lukách totiž zvítězily Křovice 5:3. Poté se modrožlutým nevydařily ani dva následující zápasy s Českým Meziříčím B a Opočnem B, kterému rovněž podlehli. Následovala také vysoká porážka s Dobruškou 1:11. Ta však od začátku ročníku drtí všechny své soupeře a se ziskem pětadvaceti bodů míří za postupem do vyšší soutěže.</p>
+        <p>Následně se ale vamberecká rezerva vrátila na vítěznou vlnu. Nejprve doma rozdrtila Olešnici vysoko 10:2, k čemuž přispěl pěti góly <b>Ondřej Dostál</b>. Góly nešetřila ani v Čermné nad Orlicí, kde zvítězila 7:1. Na závěr první poloviny 10. ligy si připsala ještě tříbodové vítězství po těsném výsledku na hřišti Kostelecké Lhoty B. V konečném součtu z toho bylo krásné třetí místo se ziskem patnácti bodů a skóre 30:27. Jarní část zahájí TJ Baník Vamberk B 10. dubna domácím duelem proti Olešnici v Orlických horách.</p>
+        <p><b>Hodnocení trenéra Maroše Saba:</b> <em>Výsledky rezervy Baníku jsou uspokojivé. Snažíme se do mužstva zapracovat mladé kluky, což bude ještě chvíli trvat, než si všechno sedne. Musíme ale potrénovat, protože bez tréninku to nepůjde. Umístění v tabulce není špatné, ale mohlo být lepší. I nadále musíme pracovat a zlepšovat podmínky tak, aby to kluky bavilo.</em></p>
+      `
+    },  
+
     
     
         {
