@@ -1,5 +1,22 @@
 const clankyData = [
 
+        
+              {
+        id: "28-Banik-Preje-Krasne-Vanoce",
+        kat: "klub",
+        badgeText: "Klub",
+        badgeClass: "badge-klub",
+        datum: "22. 12. 2026",
+        autor: "Ondřej Gruncl",
+        titulek: "Krásné a klidné Vánoce všem hráčům, trenérům, rodičům, partnerům i fanouškům!",
+        perex: "Děkujeme za podporu v roce, kdy si připomínáme 120 let fotbalu ve Vamberku. Do roku 2027 přejeme hlavně zdraví, pohodu, radost ze hry a ať se nám na jaře daří na hřišti i v kabině. Od ledna se zase rozjíždíme – těšíme se na viděnou na stadionu",
+        obrazek: "images/clanek28.png",
+        obsah: `
+      `
+    },  
+
+    
+
                    {
         id: "27-Hodnoceni-Podzimni-Sezony-B-Tym",
         kat: "b-tym",
