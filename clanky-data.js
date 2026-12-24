@@ -1,5 +1,25 @@
 const clankyData = [
 
+            
+              {
+        id: "29-Prvni-Zimni-Posila-Prichazi-Adam-Ferebauer",
+        kat: "a-tym",
+        badgeText: "A-tým",
+        badgeClass: "badge-a-tym",
+        datum: "24. 12. 2026",
+        autor: "Ondřej Gruncl",
+        titulek: "První zimní posila! Do Baníku Vamberk se vrací Adam Ferebauer",
+        perex: "Kádr A-týmu hlásí první změnu během dlouhé zimní přestávky. Dres mužů poprvé oblékne dvaadvacetiletý Adam Ferebauer, který se po studiích na Kladně vrací zpět do východních Čech. Mladý útočník, jenž dokáže nastoupit také v záloze, přichází ze středočeských Kročehlav.",
+        obrazek: "images/clanek29.jpg",
+        obsah: `
+<p>Již od mládežnických kategorií oblékal <b>Adam Ferebauer</b> modrožlutý dres. V krajském přeboru mladších žáků v sezoně 2015/16 patřil k důležitým článkům týmu, když v 27 odehraných duelech nasázel devět branek. Následně dvaadvacetiletý forvard či středopolař prošel kategorií starších žáků, a to jak ve Vamberku, tak v dresu Rokytnice v Orlických horách. V dorosteneckém věku se však jeho fotbalová kariéra na čas pozastavila. K fotbalu se vrátil až během studia fyzioterapie na Kladně.</p>
+<p>Od sezony 2024/25 začal vamberecký odchovanec oblékat dres TJ Meteor Pletený Újezd a ani zde se střelecky nedržel zpátky. V šestnácti zápasech totiž zaznamenal hned třináct branek. V následujícím ročníku odehrál také deset utkání a přidal čtyři góly. Kromě toho působí i v nohejbalovém klubu TJ Peklo nad Zdobnicí. Následně přišel také přesun do nedalekých Kročehlav, kde během podzimní části sezony 2026/27 oblékal zelenobílý dres. V jarní části už bude Adam působit zpátky ve vambereckém Baníku, kde poprvé oblékne dres A-týmu pod vedením trenéra Pavla Potužníka.</p>        <p><b>Ohlas Adama Ferebauera po návratu:</b> <em>K mému přestupu došlo poměrně jednoduše. Jelikož studuji fyzioterapii na Kladně, poslední dva roky jsem hrál tam. Teď jsem v posledním ročníku a díky tomu, že už do školy prakticky nedojíždím, bylo rozhodnutí jasné. Přece jen jsem dospělou soutěž za Vamberk ještě nehrál a těším se na to.</em></p>
+
+      `
+    },  
+
+    
+
         
               {
         id: "28-Banik-Preje-Krasne-Vanoce",
